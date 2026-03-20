@@ -1,0 +1,2 @@
+# chodak-oshxonasi
+Mazzali taomlar
